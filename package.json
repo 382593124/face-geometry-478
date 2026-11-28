@@ -1,0 +1,11 @@
+{
+  "name": "face-geometry-478",
+  "version": "1.0.0",
+  "description": "Dependency-free photo geometry for MediaPipe Face Landmarker output",
+  "type": "module",
+  "exports": "./index.js",
+  "files": ["index.js", "docs"],
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test tests/geometry.test.js" }
+}
