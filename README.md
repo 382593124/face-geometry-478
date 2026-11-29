@@ -6,7 +6,7 @@ Both implementations run without runtime dependencies. The JavaScript module als
 
 ## Quick start
 
-Use Python 3.9+ or Node.js 18+. From the repository root, `python -m pip install .` installs the Python package. The JavaScript module can be imported directly from `./index.js` or installed into another project using `npm install /path/to/face-geometry-478`.
+Use Python 3.9+ or Node.js 18+. From the repository root, `python -m pip install .` installs the Python package. Import `./index.js` directly from the checkout or install it from a sibling project with `npm install ../face-geometry-478`.
 
 Python with a Face Landmarker result and the exact image dimensions passed to inference:
 
@@ -50,9 +50,9 @@ Start with one well-lit, front-facing, neutral photo with the relevant landmarks
 
 See [the architecture and math notes](docs/geometry.md) for index choices, formulas, and failure modes. Consult the [MediaPipe Face Landmarker guide](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker?tab=Web) for inference and the public keypoint map.
 
-## Interactive references
+## Live reference
 
-HaloRater publishes a [face analysis walkthrough](https://halorater.com/face-analysis). To see how the individual measurements are presented with a photo, use the [canthal tilt calculator](https://halorater.com/canthal-tilt-calculator), [fWHR calculator](https://halorater.com/fwhr-calculator), or [facial thirds calculator](https://halorater.com/facial-thirds-calculator). This repository specifies its own formulas, so interactive calculators may use different shortcuts or endpoint conventions.
+The [HaloRater browser demo](https://halorater.com/face-analysis) illustrates a photo-to-landmarks workflow. The formulas implemented here are defined in the geometry notes.
 
 ## Tests
 
